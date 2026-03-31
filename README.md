@@ -1,6 +1,18 @@
 # Hi, I'm Alexander! 👋
 
 This project is an automation framework for running automated tests of web pages using Serenity BDD 4.0
+## Architecture
+```bash
+my-serenity-project
+├── src
+│   ├── test
+│   │   ├── java             # Step Definitions
+│   │   └── resources
+│   │       └── features     # Gherkin .feature files
+├── pom.xml                  # Maven configuration
+└── serenity.conf            # Serenity configuration
+```
+
 ## Features
 
 The following features are automated in the framework
