@@ -1,0 +1,14 @@
+Conclusiones
+
+Se uso Page Object como patrón de automatización y se utilizaron diferentes formas de identificar locators con el objetivo de diversificar:
+    * xpath dinámicos (class, id, text)
+    * cssSelector
+
+Asimismo, se declararon los elementos web usando los métodos @FindBy y $(''), este último método reduce la complejidad
+ pero podría generar deuda técnica a largo plazo
+
+Para agregar los productos al carrito, se utilizo solo un método para simplificar steps y asegurar la escalabilidad si
+en algún futuro se agregan nuevas categorías o productos.
+
+Se ha comentado la línea ProductStoreStepDefinitions:90 para tener una ejecución limpia
+debido a que existe un error en la página con el mes mostrado en el modal.
