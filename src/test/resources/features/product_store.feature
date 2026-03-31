@@ -10,7 +10,7 @@ Feature: Product Store
     Then User go to the cart
       And User verifies the listed products
       And User complete the purchase information
-        | Name               | Country | City | Credit Card      | Month | Year |
-        | Alexander Giovanni | Peru    | Lima | 4012888888881881 | 12    | 2030 |
+        | Name      | Country | City | Credit Card      | Month | Year |
+        | Alexander | Peru    | Lima | 4012888888881881 | 12    | 2030 |
     When User buys the products
     Then User verifies the successful purchase
